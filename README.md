@@ -1,32 +1,25 @@
-# React + TypeScript + Vite
+# كتيبة تالته اعدادي
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+The complete source code of this Whacka app, downloaded on 2026-12-04.
+Nothing is taken out: your own files exactly as they are, and the Whacka platform code
+the app is built with, the same files Whacka uses when it publishes it.
 
-Currently, two official plugins are available:
+## What is inside
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `src/`: your app's own code (`src/App.jsx`, pages, components, hooks and the rest).
+- `src/lib/`: the Whacka library the app uses for data, sign-in, files, AI, payments,
+  push messages and more.
+- `src/main.jsx` and `index.html`: how the app starts.
+- `package.json`, `package-lock.json`, `vite.config.js`, `tailwind.config.js`,
+  `postcss.config.js`: the build setup. `npm ci` then `npm run build` builds it.
+- `.env.example`: the settings Whacka's build gives the app.
 
-## React Compiler
+## Will it run somewhere else?
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This code calls Whacka's servers for its data, sign-in, files, AI and payments.
+Those servers stop on December 16, 2026, so after that the app will not run as it is.
+The complete code, together with your data, is enough for a developer or another AI
+tool to rebuild the app on another service.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Your records and stored files are not in this download. To get everything, open the
+App tab, then Developer, and choose Download everything.
